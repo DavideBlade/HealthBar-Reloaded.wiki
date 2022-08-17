@@ -1,0 +1,17 @@
+**Q: Does this work with ScoreboardStats or NametagEdit?** <br/>
+A: The standard API does not promote compatibility between plugins. They use their own system and this could lead to players crashing and overwriting the main board (saved on disk) used by HealthBar. It seems, however, that ScoreboardStats is compatible with HealthBar.
+
+**Q: Could you add health bars under the player's name?** <br/>
+A: I cannot set an individual text for each player, like on mobs. I can change only the number, and I cannot change the position or the color of that number.
+
+**Q: Could you set a range to see the health?** <br/>
+A: I'm limited by minecraft client, so I cannot change this, nor the position of the bar. You can use the option to see the bar of the mob only looking directly at him, and even this is limited. <br/><br/>
+
+
+**What this plugin cannot do:**
+* Add more lines to mobs
+* Set individual text below the players' name
+* Set a color before the number of the health below
+* Display the health below only for some players, while others have it hidden
+* Change the range from which you can see the health below
+* Use options on mobs, like range, height, width, etc.. of the health bar
