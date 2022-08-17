@@ -26,7 +26,7 @@ Finally, you can add these lines to `plugin.yml` to make it load after HealthBar
 `softdepend: [HealthBar-Reloaded]` <br/><br/>
 
 
-## Plugins that uses the scoreboard(s)
+## Plugins that uses the [Scoreboard(s)](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/Scoreboard.html)
 This plugin uses only the main scoreboard (the one that is saved to the disk) to display players' healths. If permissions are enable in the config.yml (`use-player-bar-permissions: true`), a fake (empty) scoreboard will be sent to the players without permissions. <br/>
 Make sure to do your operations on the main scoreboard, and there won't be any problem.
 
