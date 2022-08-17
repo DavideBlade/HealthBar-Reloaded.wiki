@@ -46,3 +46,56 @@ player-bars:
 
 
 # On mobs
+### Bars mode
+At the moment there are 5 different styles. Remember to set this in the config.yml:
+
+```YAML
+mob-bars:
+  enable: true
+  display-style: (see below)
+  text-mode: false
+```
+
+| Display-style | Example |
+| --- | --- |
+| display-style: 1 | ![good health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-16_232604_zpsc7307963.png) <br/> ![low health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-16_232620_zps6476f047.png) <br/> ![critical health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-16_232641_zpse2aed2d8.png) |
+| display-style: 2 | ![good health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-17_200206_zpsdbf28e5f.png) <br/> ![low health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-17_200211_zpsf0b202c9.png) <br/> ![critical health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-17_200215_zps646f2a9f.png) |
+| display-style: 3 | ![good health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-17_200300_zps0a4a2bf1.png) <br/> ![low health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-17_200307_zps17d8050b.png) <br/> ![critical health](http://i1329.photobucket.com/albums/w547/filoghost/2013-04-17_200313_zps83b6a2e8.png) |
+| display-style: 4 | ![good health](http://i1329.photobucket.com/albums/w547/filoghost/mobs/bar_4s1_zpsc1208eed.png) <br/> ![low health](http://i1329.photobucket.com/albums/w547/filoghost/mobs/bar_4s2_zpsa3549488.png) |
+| display-style: 5 | ![good health](http://i1329.photobucket.com/albums/w547/filoghost/mobs/bar_5s1_zps43740885.png) <br/> ![low health](http://i1329.photobucket.com/albums/w547/filoghost/mobs/bar_5s2_zps10939dc2.png) <br/> ![critical health](http://i1329.photobucket.com/albums/w547/filoghost/mobs/bar_5s3_zps24245935.png) |
+
+### Text mode
+The health is displayed as text, remember to set this in the config:
+```YAML
+mob-bars:
+  enable: true
+  text-mode: true
+  custom-text-enable: false # Custom text mode is explained in the next paragraph
+```
+It will appear like this: ![Text mode health bar](http://i1329.photobucket.com/albums/w547/filoghost/mobs/t_def_zps48d735ac.png)
+
+### Custom text mode
+Here you can set the position of each element, set this in the config:
+```YAML
+mob-bars:
+  enable: true
+  text-mode: true
+  custom-text-enable: true
+  custom-text: (see below)
+```
+
+Placeholders:
+| Placeholder | Replacement |
+| --- | --- |
+| {name} | the name of the mob |
+| {health} | the current health |
+| {max} | the maximum health |
+| <3 | ❤ |
+
+Some examples:
+| Setting | Screenshot |
+| --- | --- |
+| custom-text: '{name} &c{health} &4<3' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/t_c1_zps6a7d8206.png) |
+| custom-text: '{health} &5&lHP' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/t_c3_zpsd68f4fa2.png) |
+| custom-text: '{health}/{max}' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/t_c2_zpsc0bd8d3c.png) |
+| custom-text: '&6{health}/{max} &f- {name}' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/mobs/t_c4_zpsfe7ef467.png) |
