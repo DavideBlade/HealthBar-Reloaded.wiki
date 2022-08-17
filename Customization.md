@@ -29,7 +29,7 @@ At the moment text mode is not configurable. It will show like this: <br/>
 
 
 ## Under the name
-The health is displayed under the player's name. The text you set in config.yml will be after the health value and can't be unique per player (cannot be changed due to minecraft limitations). You can use formatting codes (&4, &l, &n, &k...) and a placeholder `<3` that will be replaced by a heart symbol (❤). Remember to set this in the config:
+The health is displayed under the player's name. The text you set in config.yml will be after the health value and can't be unique per player (cannot be changed due to minecraft limitations). You can use formatting codes (&4, &l, &n, &k...) and a placeholder `<3` that will be replaced by a heart symbol (`❤`). Remember to set this in the config:
 ```YAML
 player-bars:
   enable: true
@@ -42,8 +42,8 @@ player-bars:
 | text: '&c<3' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/redheart_zpsd1728c46.png) |
 | text: '/ 20 &aHP' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/greenhp_zpsc87df753.png) |
 | text: '&0&oHealth' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/italichealth_zpsa3058653.png) |
-<br/><br/>
 
+<br/><br/>
 
 # On mobs
 ### Bars mode
@@ -90,7 +90,7 @@ Placeholders:
 | {name} | the name of the mob |
 | {health} | the current health |
 | {max} | the maximum health |
-| <3 | ❤ |
+| <3 | `❤` |
 
 Some examples:
 | Setting | Screenshot |
@@ -99,3 +99,38 @@ Some examples:
 | custom-text: '{health} &5&lHP' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/t_c3_zpsd68f4fa2.png) |
 | custom-text: '{health}/{max}' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/t_c2_zpsc0bd8d3c.png) |
 | custom-text: '&6{health}/{max} &f- {name}' | ![health bar example](http://i1329.photobucket.com/albums/w547/filoghost/mobs/t_c4_zpsfe7ef467.png) |
+
+<br/><br/>
+
+# Custom file
+Here you can make your custom health bars! There are two similar files: one for players, and one for mobs. You have to set a bar for each stage, you can use color codes and formatting codes. There are some placeholders, because symbols cannot be stored in yaml files: <br/>
+<3 = `❤` <br/>
+[x] = `█` <br/>
+[/] = `▌` <br/>
+[*] = `★` <br/>
+[p] = `●` <br/>
+[+] = `♦` <br/>
+[++] = `✦` <br/>
+
+Note: you cannot use placeholders like {name} and {health} here! Use the custom-text instead. <br/>
+The files are made of 10 (for mobs) and 20 (for players) lines, each one represent the state of the bar at a certain percentage of health.
+
+**Example (mobs)**:
+```YAML
+5-percent-bar: '&c5% HP'
+10-percent-bar: '&c10% HP'
+...
+```
+
+**Example (players)**:
+```YAML
+10-percent:
+  prefix: '&c'
+  suffix: ' 10% HP'
+20-percent:
+  prefix: '&c'
+  suffix: ' 20% HP'
+...
+```
+
+Using the color codes as prefix, you'll be able to format the name of a player.
