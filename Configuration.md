@@ -1,6 +1,13 @@
 If you want to customize your health bars, read here: [customization page](https://github.com/DavideBlade/HealthBar-Reloaded/wiki/Customization).
 
 ```YAML
+#           ---- + HealthBar by DavideBlade + ----
+#
+#         Please read the instructions before editing:
+# https://github.com/DavideBlade/HealthBar-Reloaded/wiki/Configuration
+#
+#           ---- + ---------------------- + ----
+#
 player-bars:
 
   # Enable or disable player health bars.
@@ -119,6 +126,12 @@ mob-bars:
   # These mobs won't show the health.
   # The names are the same in locale.yml
   disabled-types: creeper,zombie,skeleton,iron_golem
+
+
+# Compatibility with other plugins
+hooks:
+  # If you have MythicMobs, enable this to hide health on mobs of the plugin
+  MythicMobs: false
 
 
 
