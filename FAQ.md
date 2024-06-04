@@ -12,6 +12,12 @@ If they are players and the health bar under the name is enabled (and always sho
 **Q: Is it possible to remove the health bar from [MythicMobs](https://www.spigotmc.org/resources/5702/) mobs?** <br/>
 A: Yes, just set `MythicMobs: true` in the hooks section (in the `config.yml`).
 
+**Q: Is it possible to remove the HealthBar bar from [LevelledMobs](https://www.spigotmc.org/resources/74304/) mobs?** <br/>
+A: Yes, just set `LevelledMobs: LevelledMobs` in the hooks section (in the `config.yml`).
+
+**Q: Can I set the bar configured in HealthBar also on [LevelledMobs](https://www.spigotmc.org/resources/74304/) mobs?** <br/>
+A: Yes, just set `LevelledMobs: HealthBar` in the hooks section (in the `config.yml`).
+
 **Q: Is it possible to add support for versions lower than Java 16?** <br/>
 A: Unfortunately, no. Although the plugin is developed with Java 8 syntax, MythicMobs requires Java 16 and therefore, in order to hook into it, HealthBar must also be compiled with Java 16.
 
