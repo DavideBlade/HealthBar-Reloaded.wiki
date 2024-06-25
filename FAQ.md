@@ -21,6 +21,9 @@ A: Yes, just set `LevelledMobs: HealthBar` in the hooks section (in the `config.
 **Q: Is it possible to remove the health bar from [AuraMobs](https://www.spigotmc.org/resources/94168/) mobs?** <br/>
 A: Yes, just set `AuraMobs: true` in the hooks section (in the `config.yml`).
 
+**Q: Is it possible to remove the health bar from mobs stacked by [WildStacker](https://www.spigotmc.org/resources/87404/)?** <br/>
+A: Yes, just set `WildStacker: true` in the hooks section (in the `config.yml`).
+
 **Q: Is it possible to add support for versions lower than Java 17?** <br/>
 A: Unfortunately, no. Although the plugin is developed with Java 8 syntax, MythicMobs requires Java 16 and LevelledMobs requires Java 17. Therefore, in order to hook into them, HealthBar must also be compiled with Java 17.
 
