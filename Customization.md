@@ -87,7 +87,7 @@ mob-bars:
 Placeholders:
 | Placeholder | Replacement |
 | --- | --- |
-| {name} | the name of the mob |
+| {name} | The name of the mob, which will correspond to the first value found from the following: <ol><li>Custom name of the mob (e.g. the one set with a name tag)</li><li>The custom name set in the `locale.yml` file</li><li>The real (vanilla) name</li></ol> |
 | {health} | the current health |
 | {max} | the maximum health |
 | <3 | `❤` |
