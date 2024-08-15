@@ -1,3 +1,6 @@
+If you want to customize your health bars, read here: [customization page](https://github.com/DavideBlade/HealthBar-Reloaded/wiki/Customization).
+
+```YAML
 #           ---- + HealthBar by DavideBlade + ----
 #
 #         Please read the instructions before editing:
@@ -83,6 +86,7 @@ mob-bars:
 
   # Should the bar be shown on renamed mobs? If so, how?
   # You can choose between "override", "append", and "no".
+  # Note: The “append” option is in beta.
   show-on-named-mobs: override
 
   # The style for the bar. You can choose between 5 style (1,2,3,4,5).
@@ -158,3 +162,4 @@ use-player-bar-permissions: false
 # This is a temporary fix for other plugin like MobArena overriding player health bars when in the arena.
 # Enable this to fix, HealthBar will try to take over other scoreboards from other plugins.
 override-other-scoreboard: false
+```
