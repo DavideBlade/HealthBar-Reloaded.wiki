@@ -1,10 +1,10 @@
 ## Plugins that changes player/mob health
-Good news for you: you can make your plugin compatible without hooking! Just make sure to use this methods if you want to change an entity's health, after your calculations:
+Good news for you: you can make your plugin compatible without hooking! Just make sure to use these methods if you want to change an entity's health, after your calculations:
 
 `entity.setMaxHealth(...);` <br/>
 `entity.setHealth(...);` <br/>
 
-Health Bar will be able to display the corrent health for mobs and players. <br/><br/>
+Health Bar will be able to display the current health for mobs and players. <br/><br/>
 
 
 ## Plugins that change [Teams](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/Team.html) and their prefixes and suffixes
