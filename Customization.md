@@ -4,13 +4,15 @@ There are three different types of health bars: after a player's name over his h
 
 ## After the name
 ### Bar mode
-There are 6 styles for the players' health bars: you can set in the config a number between 1 and 6. Remember to set this in the config.yml:
+There are 7 styles for the players' health bars: you can set in the config a number between 1 and 7. Remember to set this in the `config.yml`:
 
 ```YAML
 player-bars:
   enable: true
-  text-mode: false
-  display-style: (see below)
+  after-name:
+    enable: true
+    text-mode: false
+    display-style: (see below)
 ```
 
 | Display-style | Example |
