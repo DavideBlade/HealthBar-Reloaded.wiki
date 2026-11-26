@@ -28,7 +28,7 @@ A: Yes, just set `WildStacker: true` in the hooks section (in the `config.yml`).
 A: Yes, just set `EliteMobs: true` in the hooks section (in the `config.yml`).
 
 **Q: Is it possible to add support for versions lower than Java 17?** <br/>
-A: Unfortunately, no. Although the plugin is developed with Java 8 syntax, MythicMobs requires Java 16 and LevelledMobs requires Java 17. Therefore, in order to hook into them, HealthBar must also be compiled with Java 17.
+A: Unfortunately, no. To hook into MythicMobs (which requires Java 16) and LevelledMobs (which requires Java 17), HealthBar must also be compiled with Java 17. On Minecraft 1.17 this means 1.17.1, the first version that runs on Java 17.
 
 **Q: Could you set a range to see the health?** <br/>
 A: I'm limited by minecraft client, so I cannot change this, nor the position of the bar. You can use the option to see the bar of the mob only looking directly at him, and even this is limited. <br/><br/>
