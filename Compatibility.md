@@ -18,7 +18,7 @@ import com.gmail.davideblade99.healthbar.api.BarHideEvent;
 public void onBarHide(BarHideEvent event) {
    OfflinePlayer player = event.getOfflinePlayer();
    // More stuff, like restoring the tag of your plugin
-`}
+}
 ```
 Full example of a plugin that uses the custom event: https://pastebin.com/nZ6Pwvnj
 
