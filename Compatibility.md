@@ -1,29 +1,9 @@
 ## Plugins that changes player/mob health
-Good news for you: you can make your plugin compatible without hooking! Just make sure to use these methods if you want to change an entity's health, after your calculations:
-
-`entity.setMaxHealth(...);` <br/>
-`entity.setHealth(...);` <br/>
-
-Health Bar will be able to display the current health for mobs and players. <br/><br/>
+No hook is needed: see [Changing health from your plugin](https://github.com/DavideBlade/HealthBar-Reloaded/wiki/API#changing-health-from-your-plugin) on the API page. <br/><br/>
 
 
 ## Plugins that change [Teams](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/Team.html) and their prefixes and suffixes
-You can listen to the custom event: `BarHideEvent`.
-
-Example: <br/>
-```java
-import com.gmail.davideblade99.healthbar.api.BarHideEvent;
-
-@EventHandler
-public void onBarHide(BarHideEvent event) {
-   OfflinePlayer player = event.getOfflinePlayer();
-   // More stuff, like restoring the tag of your plugin
-}
-```
-Full example of a plugin that uses the custom event: https://pastebin.com/nZ6Pwvnj
-
-Finally, you can add these lines to `plugin.yml` to make it load after HealthBar:
-`softdepend: [HealthBar-Reloaded]` <br/><br/>
+Listen to the custom event `BarHideEvent` to restore your tags: see [Player bars](https://github.com/DavideBlade/HealthBar-Reloaded/wiki/API#player-bars) on the API page. <br/><br/>
 
 
 ## Plugins that uses the [Scoreboard(s)](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/scoreboard/Scoreboard.html)
