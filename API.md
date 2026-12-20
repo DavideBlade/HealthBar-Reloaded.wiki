@@ -46,12 +46,23 @@ HealthBarAPI.getMobName(mob);     // the mob's own name, even while the bar is s
 
 
 ## Player bars
-When the bar after a player's name is hidden, HealthBar-Reloaded fires `BarHideEvent`: listen to it to restore your own name tag. See [Compatibility](https://github.com/DavideBlade/HealthBar-Reloaded/wiki/Compatibility) for an example.
+When the bar after a player's name is hidden, HealthBar-Reloaded fires `BarHideEvent`: listen to it to restore your own name tag (e.g., a team prefix or suffix set by your plugin).
+
+```java
+import com.gmail.davideblade99.healthbar.api.BarHideEvent;
+
+@EventHandler
+public void onBarHide(BarHideEvent event) {
+   OfflinePlayer player = event.getOfflinePlayer();
+   // More stuff, like restoring the tag of your plugin
+}
+```
+Full example of a plugin that uses the custom event: https://pastebin.com/nZ6Pwvnj
 <br/><br/>
 
 
 ## Changing health from your plugin
 No hook is needed. A bar is updated one tick after an entity is damaged or healed (`EntityDamageEvent`, `EntityRegainHealthEvent`), with the entity's health and maximum health at that moment. So:
-- set the health with `LivingEntity#setHealth(...)` and the maximum health through the maximum health attribute (`Attribute.MAX_HEALTH`, called `GENERIC_MAX_HEALTH` up to 1.21.1), not with the deprecated `setMaxHealth(...)`;
+- set the health with `setHealth(...)` and the maximum health with `setMaxHealth(...)` or with the attribute itself (`Attribute.MAX_HEALTH`, called `GENERIC_MAX_HEALTH` up to 1.21.1);
 - changes made while your plugin handles the damage or the healing are shown right away;
 - a change made at another time (e.g., by a command) is shown at the next damage or healing.
